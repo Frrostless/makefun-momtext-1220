@@ -6,12 +6,12 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The
 line was picked from a 17-candidate pool across three premise
 clusters (already-did-it overreach, fumble/autocorrect, wrong
 recipient/read receipts); five finalists are committed as successive
-revisions, champion last. This revision: 1 of 5, caps not yelling.
+revisions, champion last. This revision: 2 of 5, plumber four times.
 """
 
 import os
 
-LINE = "HI HONEY THIS IS MOM. I AM NOT YELLING. THE LETTERS ARE JUST BIGGER LIKE THIS. CALL YOUR MOTHER"
+LINE = "Honey how do I delete a text. I sent 'I love you' to the plumber 4 times. He is coming Thursday now"
 
 
 def main() -> None:
