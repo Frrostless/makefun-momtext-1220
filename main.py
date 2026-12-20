@@ -6,12 +6,13 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The
 line was picked from a 17-candidate pool across three premise
 clusters (already-did-it overreach, fumble/autocorrect, wrong
 recipient/read receipts); five finalists are committed as successive
-revisions, champion last. This revision: 4 of 5, answered your boss.
+revisions, champion last. This revision: 5 of 5, champion, moved
+your wedding to June.
 """
 
 import os
 
-LINE = "Sweetie I answered your boss. I said you work too hard and he owes you 11 days. He wrote back 'ok' -Mom"
+LINE = "I READ ALL 214 OF YOUR MESSAGES. YOU AND MAYA ARE FINE. ALSO I MOVED YOUR WEDDING TO JUNE. LOVE MOM"
 
 
 def main() -> None:
