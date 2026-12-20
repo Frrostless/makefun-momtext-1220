@@ -6,12 +6,12 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The
 line was picked from a 17-candidate pool across three premise
 clusters (already-did-it overreach, fumble/autocorrect, wrong
 recipient/read receipts); five finalists are committed as successive
-revisions, champion last. This revision: 3 of 5, read receipts.
+revisions, champion last. This revision: 4 of 5, answered your boss.
 """
 
 import os
 
-LINE = "I CAN SEE YOU READ THIS. THE LITTLE CHECK MARKS. CALL ME. I KNOW YOU'RE AWAKE. LOVE MOM"
+LINE = "Sweetie I answered your boss. I said you work too hard and he owes you 11 days. He wrote back 'ok' -Mom"
 
 
 def main() -> None:
